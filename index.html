@@ -1,16 +1,16 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>サポート｜盛り度メーター</title>
-<style>body{font-family:-apple-system,"Hiragino Sans",sans-serif;max-width:720px;margin:0 auto;padding:32px 20px;line-height:1.8;color:#1e1828;background:#fff}
-h1{font-size:28px;background:linear-gradient(90deg,#ff5e7a,#7c5cff);-webkit-background-clip:text;color:transparent}
-h2{font-size:19px;margin-top:32px}h3{font-size:16px;margin-top:24px}a{color:#7c5cff}footer{margin-top:48px;font-size:13px;color:#777}
-@media (prefers-color-scheme:dark){body{background:#121016;color:#eee}}</style></head><body><h1>盛り度メーター</h1><p>写真の加工っぽさをAIが推定するiPhoneアプリ「盛り度メーター」のサポートページです。判定のしくみ、お問い合わせ先、購入の復元の方法をまとめています。</p>
+<style>body{font-family:-apple-system,"Hiragino Sans",sans-serif;max-width:720px;margin:0 auto;padding:32px 20px;line-height:1.8;color:#1e1a3c;background:#fff}
+h1{font-size:28px}
+h2{font-size:19px;margin-top:32px}h3{font-size:16px;margin-top:24px}a{color:#b3245f}footer{margin-top:48px;font-size:13px;color:#777}
+@media (prefers-color-scheme:dark){body{background:#121016;color:#eee}a{color:#ffa3c4}}</style></head><body><h1>盛り度メーター</h1><p>写真の加工っぽさをAIが推定するiPhoneアプリ「盛り度メーター」のサポートページです。判定のしくみ、お問い合わせ先、購入の復元の方法をまとめています。</p>
 <h2>判定のしくみと精度</h2>
 <h3>何を見ているか</h3>
 <ul><li><strong>肌</strong>：カメラで撮った写真には、細かいザラつき（ノイズ）が写真全体にほぼ均一に乗っています。美肌加工をすると、肌の部分だけザラつきが消えます。写真の背景と比べて、肌のザラつきが不自然に少ないかを調べます。</li><li><strong>目</strong>：目の幅や開き具合を、顔の幅と比べます。</li><li><strong>輪郭</strong>：エラのあたりの顔の幅を、頬の幅と比べます。</li></ul>
 <h3>盛り度の意味</h3>
-<p>盛り度は、無加工の写真と比べてどれだけ加工っぽいかを0〜100で表した数値です。無加工の写真の半分は30未満になり、80以上になるのは無加工の写真の約7%だけです。結果画面には「無加工の写真100枚のうち、何枚より加工っぽく見えるか」も表示します。</p>
+<p>盛り度は、無加工の写真と比べてどれだけ加工っぽいかを0〜100で表した数値です。無加工の写真の半分は30未満になり、80以上になるのは無加工の写真の約7%です（開発時に使った写真での値）。結果画面には「無加工の写真100枚のうち、何枚より加工っぽく見えるか」も表示します。</p>
 <h3>精度について</h3>
-<ul><li>強い加工は、およそ9割の確率で無加工の写真と見分けられます（開発時の検証データでの値）。</li><li>控えめな加工は見分けにくく、無加工の写真でも盛り度が高く出ることがあります。たとえば、もともと目が大きい人は目のスコアが高く出やすくなります。</li><li>美白など、色や明るさの加工は判定の対象外です。</li></ul>
+<ul><li>開発時の検証では、強い加工をした写真の約9割が60以上になりました。無加工の写真も、約2割は60以上になりました。実際のアプリの加工では、結果が変わることがあります。</li><li>控えめな加工は見分けにくく、無加工の写真でも盛り度が高く出ることがあります。たとえば、もともと目が大きい人は目のスコアが高く出やすくなります。</li><li>美白など、色や明るさの加工は判定の対象外です。</li></ul>
 <h3>加工前の推測について</h3>
 <p>結果画面には「加工前の推測」として、加工前の写真をAIが推測した画像を表示できます（動画広告を見ると開きます。推測が難しい写真では表示しません）。</p>
 <ul><li>肌のなめらかさ、目の大きさ、輪郭の幅を、無加工の写真に多い状態へ近づけて作った画像です。加工前の実際の写真を復元するものではありません。</li><li><strong>AIが推測して作った画像で、本当の素顔や加工前の写真ではありません。</strong> 画像には「推測」と表示します。</li><li>美白など、色や明るさの加工は戻せません。別人のように見えることもあります。</li><li>加工が弱い写真や、顔の形をうまく読み取れなかった写真では、推測の精度が下がります。その場合は注意書きを表示するか、推測そのものを表示しません。</li><li>推測画像も端末の中だけで作り、外部に送信・保存しません。シェアカードに載せるときも「推測」と表示します。</li></ul>
